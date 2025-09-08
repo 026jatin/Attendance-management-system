@@ -35,5 +35,5 @@ It provides REST APIs to **mark attendance (Punch In/Out)** and **fetch attendan
 
 ### 1️⃣ Clone the Repository
 ```sh
-git clone https://github.com/your-username/attendance-management.git
+git clone https://github.com/026jatin/Attendance-management-system.git
 cd attendance-management
